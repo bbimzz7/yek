@@ -2951,8 +2951,15 @@
     "userId": "12054723201",
     "source": "script",
     "createdAt": "2026-11-28T15:06:27.513Z",
-    "lastUsed": null,
+    "lastUsed": "2026-11-28T15:07:54.219Z",
     "geo": {
+      "ip": "138.122.148.124",
+      "city": "Januária",
+      "region": "Minas Gerais",
+      "country": "Brazil",
+      "cc": "BR"
+    },
+    "lastGeo": {
       "ip": "138.122.148.124",
       "city": "Januária",
       "region": "Minas Gerais",
