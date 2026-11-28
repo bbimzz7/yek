@@ -2966,5 +2966,22 @@
       "country": "Brazil",
       "cc": "BR"
     }
+  },
+  "VH-8FDA61-C52B37-7876D6": {
+    "expires": "2026-11-29T17:57:18.283Z",
+    "hwid": "12073935991-b51548f1-108f-49c9-ab4b-72cb65af5eb7",
+    "browserHwid": null,
+    "username": "honduraswkwksmwmw",
+    "userId": "12073935991",
+    "source": "script",
+    "createdAt": "2026-11-28T17:57:18.771Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "172.59.211.190",
+      "city": "Newark",
+      "region": "New Jersey",
+      "country": "United States",
+      "cc": "US"
+    }
   }
 }
