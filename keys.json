@@ -2975,8 +2975,15 @@
     "userId": "12073935991",
     "source": "script",
     "createdAt": "2026-11-28T17:57:18.771Z",
-    "lastUsed": null,
+    "lastUsed": "2026-11-28T17:58:55.041Z",
     "geo": {
+      "ip": "172.59.211.190",
+      "city": "Newark",
+      "region": "New Jersey",
+      "country": "United States",
+      "cc": "US"
+    },
+    "lastGeo": {
       "ip": "172.59.211.190",
       "city": "Newark",
       "region": "New Jersey",
