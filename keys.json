@@ -2990,5 +2990,22 @@
       "country": "United States",
       "cc": "US"
     }
+  },
+  "VH-FD1A7A-289788-74E626": {
+    "expires": "2026-11-29T19:35:08.792Z",
+    "hwid": "8987901947-47b612b9-8e84-4fb1-82a5-5990e8f45eba",
+    "browserHwid": null,
+    "username": "tuak_nsuu",
+    "userId": "8987901947",
+    "source": "script",
+    "createdAt": "2026-11-28T19:35:09.284Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "182.3.73.203",
+      "city": "Kota Jambi",
+      "region": "Jambi",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
