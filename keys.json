@@ -2999,9 +2999,16 @@
     "userId": "8987901947",
     "source": "script",
     "createdAt": "2026-11-28T19:35:09.284Z",
-    "lastUsed": null,
+    "lastUsed": "2026-11-28T19:35:16.823Z",
     "geo": {
       "ip": "182.3.73.203",
+      "city": "Kota Jambi",
+      "region": "Jambi",
+      "country": "Indonesia",
+      "cc": "ID"
+    },
+    "lastGeo": {
+      "ip": "182.3.73.251",
       "city": "Kota Jambi",
       "region": "Jambi",
       "country": "Indonesia",
