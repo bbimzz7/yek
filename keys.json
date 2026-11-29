@@ -3226,14 +3226,22 @@
   },
   "VH-809E54-EBF1C2-E202E4": {
     "expires": "2026-11-30T10:02:46.778Z",
-    "hwid": null,
+    "hwid": "8113907870-939EFD25-EC1D-457A-9178-E27114765EFF",
     "browserHwid": "BR-4C75EDCD-KSTXN",
     "username": "zhfmgr",
-    "userId": null,
+    "userId": "8113907870",
     "source": "browser",
     "createdAt": "2026-11-29T10:02:47.208Z",
-    "lastUsed": null,
+    "lastUsed": "2026-11-29T10:03:01.699Z",
     "geo": {
+      "ip": "103.26.189.25",
+      "city": "East Jakarta",
+      "region": "Jakarta",
+      "country": "Indonesia",
+      "cc": "ID"
+    },
+    "boundAt": "2026-11-29T10:03:01.689Z",
+    "lastGeo": {
       "ip": "103.26.189.25",
       "city": "East Jakarta",
       "region": "Jakarta",
