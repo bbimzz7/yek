@@ -3353,8 +3353,15 @@
     "userId": "11801734909",
     "source": "script",
     "createdAt": "2026-11-29T14:12:46.165Z",
-    "lastUsed": null,
+    "lastUsed": "2026-11-29T14:15:07.953Z",
     "geo": {
+      "ip": "171.232.220.81",
+      "city": "Ho Chi Minh City",
+      "region": "Ho Chi Minh",
+      "country": "Vietnam",
+      "cc": "VN"
+    },
+    "lastGeo": {
       "ip": "171.232.220.81",
       "city": "Ho Chi Minh City",
       "region": "Ho Chi Minh",
