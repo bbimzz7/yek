@@ -3248,5 +3248,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-62485E-30D9D3-4C9216": {
+    "expires": "2026-11-30T10:03:55.958Z",
+    "hwid": "11947573020-c9edc8f4-0a12-47e9-b3a6-b4f8a28ff533",
+    "browserHwid": null,
+    "username": "numancbf24",
+    "userId": "11947573020",
+    "source": "script",
+    "createdAt": "2026-11-29T10:03:56.397Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "82.158.133.159",
+      "city": "Makassar",
+      "region": "South Sulawesi",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
