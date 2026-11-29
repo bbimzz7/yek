@@ -3086,5 +3086,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-8FF140-063543-EC0967": {
+    "expires": "2026-11-30T02:27:09.173Z",
+    "hwid": "8624039449-37E02AA6-C565-44ED-BB6D-A848842389D4",
+    "browserHwid": null,
+    "username": "James_sped123",
+    "userId": "8624039449",
+    "source": "script",
+    "createdAt": "2026-11-29T02:27:09.641Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "120.28.144.230",
+      "city": "San Juan",
+      "region": "Metro Manila",
+      "country": "Philippines",
+      "cc": "PH"
+    }
   }
 }
