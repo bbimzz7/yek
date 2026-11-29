@@ -3110,5 +3110,22 @@
       "country": "Philippines",
       "cc": "PH"
     }
+  },
+  "VH-45B5F3-C4FA98-923EB9": {
+    "expires": "2026-11-30T02:52:28.840Z",
+    "hwid": "7846865161-d2093ca2-aec4-4979-aebc-0eeaa0bebd46",
+    "browserHwid": null,
+    "username": "sam_dwayne0",
+    "userId": "7846865161",
+    "source": "script",
+    "createdAt": "2026-11-29T02:52:29.359Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "103.188.87.241",
+      "city": "Tayabas",
+      "region": "Calabarzon",
+      "country": "Philippines",
+      "cc": "PH"
+    }
   }
 }
