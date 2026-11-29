@@ -3344,5 +3344,22 @@
       "country": "Philippines",
       "cc": "PH"
     }
+  },
+  "VH-B07E6F-597600-2C2500": {
+    "expires": "2026-11-30T14:12:45.703Z",
+    "hwid": "11801734909-59325078-f476-4843-8207-caeb330e778a",
+    "browserHwid": null,
+    "username": "Tuongku12",
+    "userId": "11801734909",
+    "source": "script",
+    "createdAt": "2026-11-29T14:12:46.165Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "171.232.220.81",
+      "city": "Ho Chi Minh City",
+      "region": "Ho Chi Minh",
+      "country": "Vietnam",
+      "cc": "VN"
+    }
   }
 }
