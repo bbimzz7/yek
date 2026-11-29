@@ -3095,10 +3095,17 @@
     "userId": "8624039449",
     "source": "script",
     "createdAt": "2026-11-29T02:27:09.641Z",
-    "lastUsed": null,
+    "lastUsed": "2026-11-29T02:27:19.821Z",
     "geo": {
       "ip": "120.28.144.230",
       "city": "San Juan",
+      "region": "Metro Manila",
+      "country": "Philippines",
+      "cc": "PH"
+    },
+    "lastGeo": {
+      "ip": "112.201.248.36",
+      "city": "Caloocan",
       "region": "Metro Manila",
       "country": "Philippines",
       "cc": "PH"
