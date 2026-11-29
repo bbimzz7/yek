@@ -3223,5 +3223,22 @@
       "country": "Kyrgyzstan",
       "cc": "KG"
     }
+  },
+  "VH-809E54-EBF1C2-E202E4": {
+    "expires": "2026-11-30T10:02:46.778Z",
+    "hwid": null,
+    "browserHwid": "BR-4C75EDCD-KSTXN",
+    "username": "zhfmgr",
+    "userId": null,
+    "source": "browser",
+    "createdAt": "2026-11-29T10:02:47.208Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "103.26.189.25",
+      "city": "East Jakarta",
+      "region": "Jakarta",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
