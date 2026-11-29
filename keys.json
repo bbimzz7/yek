@@ -3392,5 +3392,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-C5A31F-A9C655-BD76F2": {
+    "expires": "2026-11-30T18:52:06.080Z",
+    "hwid": "8542838649-5c680c6d-de30-42d9-a48e-2779b52a0e2c",
+    "browserHwid": null,
+    "username": "sai_123a5",
+    "userId": "8542838649",
+    "source": "script",
+    "createdAt": "2026-11-29T18:52:06.573Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "23.88.25.29",
+      "city": "Falkenstein",
+      "region": "Saxony",
+      "country": "Germany",
+      "cc": "DE"
+    }
   }
 }
