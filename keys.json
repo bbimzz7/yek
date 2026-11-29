@@ -3281,8 +3281,15 @@
     "userId": "11449896315",
     "source": "script",
     "createdAt": "2026-11-29T10:36:38.190Z",
-    "lastUsed": null,
+    "lastUsed": "2026-11-29T10:57:44.274Z",
     "geo": {
+      "ip": "212.154.247.236",
+      "city": "Almaty",
+      "region": "Almaty",
+      "country": "Kazakhstan",
+      "cc": "KZ"
+    },
+    "lastGeo": {
       "ip": "212.154.247.236",
       "city": "Almaty",
       "region": "Almaty",
