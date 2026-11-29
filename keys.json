@@ -3416,5 +3416,22 @@
       "country": "Germany",
       "cc": "DE"
     }
+  },
+  "VH-FB2426-79F906-783F5E": {
+    "expires": "2026-11-30T23:30:04.791Z",
+    "hwid": "5618469078-46dcf307-327c-445b-a41c-88647df52183",
+    "browserHwid": null,
+    "username": "Deuzhd8",
+    "userId": "5618469078",
+    "source": "script",
+    "createdAt": "2026-11-29T23:30:05.408Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "187.244.120.43",
+      "city": "Tuxtla Gutiérrez",
+      "region": "Chiapas",
+      "country": "Mexico",
+      "cc": "MX"
+    }
   }
 }
