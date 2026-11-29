@@ -3401,8 +3401,15 @@
     "userId": "8542838649",
     "source": "script",
     "createdAt": "2026-11-29T18:52:06.573Z",
-    "lastUsed": null,
+    "lastUsed": "2026-11-29T18:52:19.903Z",
     "geo": {
+      "ip": "23.88.25.29",
+      "city": "Falkenstein",
+      "region": "Saxony",
+      "country": "Germany",
+      "cc": "DE"
+    },
+    "lastGeo": {
       "ip": "23.88.25.29",
       "city": "Falkenstein",
       "region": "Saxony",
