@@ -3038,5 +3038,22 @@
       "country": "United States",
       "cc": "US"
     }
+  },
+  "VH-41E74C-7050B0-8257B9": {
+    "expires": "2026-11-30T01:49:49.279Z",
+    "hwid": "12068663971-b72c7dfc-9b31-4b22-b587-430c3c78d3e7",
+    "browserHwid": null,
+    "username": "KyzenRhynx",
+    "userId": "12068663971",
+    "source": "script",
+    "createdAt": "2026-11-29T01:49:49.781Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "103.184.50.74",
+      "city": "Karanganyar",
+      "region": "Central Java",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
