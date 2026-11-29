@@ -3014,5 +3014,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-31F36A-504432-A42636": {
+    "expires": "2026-11-30T01:03:46.287Z",
+    "hwid": "10200218618-31d00fbc-bb72-4473-9744-1dd317a8e9f7",
+    "browserHwid": null,
+    "username": "thatgirlshay_120",
+    "userId": "10200218618",
+    "source": "script",
+    "createdAt": "2026-11-29T01:03:46.788Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "24.164.87.241",
+      "city": "Cincinnati",
+      "region": "Ohio",
+      "country": "United States",
+      "cc": "US"
+    }
   }
 }
