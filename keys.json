@@ -3329,8 +3329,15 @@
     "userId": "10472399906",
     "source": "script",
     "createdAt": "2026-11-29T12:46:29.543Z",
-    "lastUsed": null,
+    "lastUsed": "2026-11-29T12:47:48.992Z",
     "geo": {
+      "ip": "136.158.122.65",
+      "city": "Dagupan",
+      "region": "Ilocos",
+      "country": "Philippines",
+      "cc": "PH"
+    },
+    "lastGeo": {
       "ip": "136.158.122.65",
       "city": "Dagupan",
       "region": "Ilocos",
