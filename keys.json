@@ -3184,8 +3184,15 @@
     "userId": "8586457519",
     "source": "script",
     "createdAt": "2026-11-29T09:11:59.873Z",
-    "lastUsed": null,
+    "lastUsed": "2026-11-29T09:12:49.874Z",
     "geo": {
+      "ip": "14.191.139.95",
+      "city": "Hanoi",
+      "region": "Hanoi",
+      "country": "Vietnam",
+      "cc": "VN"
+    },
+    "lastGeo": {
       "ip": "14.191.139.95",
       "city": "Hanoi",
       "region": "Hanoi",
