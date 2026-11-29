@@ -3023,8 +3023,15 @@
     "userId": "10200218618",
     "source": "script",
     "createdAt": "2026-11-29T01:03:46.788Z",
-    "lastUsed": null,
+    "lastUsed": "2026-11-29T01:18:40.216Z",
     "geo": {
+      "ip": "24.164.87.241",
+      "city": "Cincinnati",
+      "region": "Ohio",
+      "country": "United States",
+      "cc": "US"
+    },
+    "lastGeo": {
       "ip": "24.164.87.241",
       "city": "Cincinnati",
       "region": "Ohio",
