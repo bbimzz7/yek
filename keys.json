@@ -3425,8 +3425,15 @@
     "userId": "5618469078",
     "source": "script",
     "createdAt": "2026-11-29T23:30:05.408Z",
-    "lastUsed": null,
+    "lastUsed": "2026-11-29T23:30:17.686Z",
     "geo": {
+      "ip": "187.244.120.43",
+      "city": "Tuxtla Gutiérrez",
+      "region": "Chiapas",
+      "country": "Mexico",
+      "cc": "MX"
+    },
+    "lastGeo": {
       "ip": "187.244.120.43",
       "city": "Tuxtla Gutiérrez",
       "region": "Chiapas",
