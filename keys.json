@@ -3320,5 +3320,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-E4DA93-58BB67-AF019F": {
+    "expires": "2026-11-30T12:46:29.073Z",
+    "hwid": "10472399906-64884489-bd3d-4916-ac02-33ada1fa1497",
+    "browserHwid": null,
+    "username": "itsme_Rhinziel0",
+    "userId": "10472399906",
+    "source": "script",
+    "createdAt": "2026-11-29T12:46:29.543Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "136.158.122.65",
+      "city": "Dagupan",
+      "region": "Ilocos",
+      "country": "Philippines",
+      "cc": "PH"
+    }
   }
 }
