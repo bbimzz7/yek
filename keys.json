@@ -3377,8 +3377,15 @@
     "userId": "12086056647",
     "source": "script",
     "createdAt": "2026-11-29T15:34:58.319Z",
-    "lastUsed": null,
+    "lastUsed": "2026-11-29T15:40:26.278Z",
     "geo": {
+      "ip": "103.184.50.74",
+      "city": "Karanganyar",
+      "region": "Central Java",
+      "country": "Indonesia",
+      "cc": "ID"
+    },
+    "lastGeo": {
       "ip": "103.184.50.74",
       "city": "Karanganyar",
       "region": "Central Java",
