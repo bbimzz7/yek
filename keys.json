@@ -3208,8 +3208,15 @@
     "userId": "10462811234",
     "source": "script",
     "createdAt": "2026-11-29T09:35:08.828Z",
-    "lastUsed": null,
+    "lastUsed": "2026-11-29T09:35:21.512Z",
     "geo": {
+      "ip": "95.87.69.40",
+      "city": "Bishkek",
+      "region": "Bishkek",
+      "country": "Kyrgyzstan",
+      "cc": "KG"
+    },
+    "lastGeo": {
       "ip": "95.87.69.40",
       "city": "Bishkek",
       "region": "Bishkek",
