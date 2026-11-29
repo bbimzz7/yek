@@ -3175,5 +3175,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-00F152-4E4A82-892EAC": {
+    "expires": "2026-11-30T09:11:59.379Z",
+    "hwid": "8586457519-682e112f-9836-4522-b407-8578134b435f",
+    "browserHwid": null,
+    "username": "Lowlever1235",
+    "userId": "8586457519",
+    "source": "script",
+    "createdAt": "2026-11-29T09:11:59.873Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "14.191.139.95",
+      "city": "Hanoi",
+      "region": "Hanoi",
+      "country": "Vietnam",
+      "cc": "VN"
+    }
   }
 }
