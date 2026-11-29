@@ -3272,5 +3272,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-E90DF0-C90DA5-5C7352": {
+    "expires": "2026-11-30T10:36:37.821Z",
+    "hwid": "11449896315-1093debd-9e84-46c1-8ee5-075f9b968b50",
+    "browserHwid": null,
+    "username": "ash198z",
+    "userId": "11449896315",
+    "source": "script",
+    "createdAt": "2026-11-29T10:36:38.190Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "212.154.247.236",
+      "city": "Almaty",
+      "region": "Almaty",
+      "country": "Kazakhstan",
+      "cc": "KZ"
+    }
   }
 }
