@@ -3449,8 +3449,15 @@
     "userId": "7458631771",
     "source": "script",
     "createdAt": "2026-11-30T01:08:07.014Z",
-    "lastUsed": null,
+    "lastUsed": "2026-11-30T01:11:53.312Z",
     "geo": {
+      "ip": "192.223.105.231",
+      "city": "Santa Cruz de la Sierra",
+      "region": "Santa Cruz Department",
+      "country": "Bolivia",
+      "cc": "BO"
+    },
+    "lastGeo": {
       "ip": "192.223.105.231",
       "city": "Santa Cruz de la Sierra",
       "region": "Santa Cruz Department",
