@@ -3560,5 +3560,22 @@
       "country": "Philippines",
       "cc": "PH"
     }
+  },
+  "VH-A68E66-DAFF2E-1934E6": {
+    "expires": "2026-12-01T06:53:27.825Z",
+    "hwid": "11921884687-f19aa334-c09b-4b84-8071-147bb2970116",
+    "browserHwid": null,
+    "username": "Bacon_l1I0Oo0O1Il1I0",
+    "userId": "11921884687",
+    "source": "script",
+    "createdAt": "2026-11-30T06:53:28.408Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "182.10.99.209",
+      "city": "Bandung",
+      "region": "West Java",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
