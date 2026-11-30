@@ -3464,5 +3464,22 @@
       "country": "Bolivia",
       "cc": "BO"
     }
+  },
+  "VH-A55BEE-B51BFA-3992F3": {
+    "expires": "2026-12-01T01:46:13.542Z",
+    "hwid": "10472632669-10b4d4fd-3e2a-410e-8f54-aa2e36e3dc73",
+    "browserHwid": null,
+    "username": "pinky_bee14",
+    "userId": "10472632669",
+    "source": "script",
+    "createdAt": "2026-11-30T01:46:14.076Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "131.226.125.51",
+      "city": "Davao City",
+      "region": "Davao Region",
+      "country": "Philippines",
+      "cc": "PH"
+    }
   }
 }
