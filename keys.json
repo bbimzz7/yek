@@ -3689,8 +3689,15 @@
     "userId": "5002245571",
     "source": "script",
     "createdAt": "2026-11-30T21:29:15.195Z",
-    "lastUsed": null,
+    "lastUsed": "2026-11-30T21:30:32.143Z",
     "geo": {
+      "ip": "190.167.175.134",
+      "city": "Santo Domingo",
+      "region": "Nacional",
+      "country": "Dominican Republic",
+      "cc": "DO"
+    },
+    "lastGeo": {
       "ip": "190.167.175.134",
       "city": "Santo Domingo",
       "region": "Nacional",
