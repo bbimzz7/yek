@@ -3608,5 +3608,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-3B3719-FBF765-335F00": {
+    "expires": "2026-12-01T10:17:33.165Z",
+    "hwid": "10201411296-58842290-58ff-4544-a1da-aa5fa04ae67d",
+    "browserHwid": null,
+    "username": "rafi999881",
+    "userId": "10201411296",
+    "source": "script",
+    "createdAt": "2026-11-30T10:17:33.661Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "162.4.63.9",
+      "city": "Grobogan",
+      "region": "Central Java",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
