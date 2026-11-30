@@ -3521,8 +3521,15 @@
     "userId": "8770470095",
     "source": "script",
     "createdAt": "2026-11-30T05:13:35.236Z",
-    "lastUsed": null,
+    "lastUsed": "2026-11-30T05:14:18.673Z",
     "geo": {
+      "ip": "49.147.177.251",
+      "city": "Tagbilaran",
+      "region": "Central Visayas",
+      "country": "Philippines",
+      "cc": "PH"
+    },
+    "lastGeo": {
       "ip": "49.147.177.251",
       "city": "Tagbilaran",
       "region": "Central Visayas",
