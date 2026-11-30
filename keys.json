@@ -3632,5 +3632,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-9725DE-C157A7-A25F39": {
+    "expires": "2026-12-01T12:29:39.888Z",
+    "hwid": "9866146242-826f7d79-db07-4297-9f4b-2e998925faac",
+    "browserHwid": null,
+    "username": "kitty_2019493",
+    "userId": "9866146242",
+    "source": "script",
+    "createdAt": "2026-11-30T12:29:40.416Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "102.66.145.208",
+      "city": "Potchefstroom",
+      "region": "North West",
+      "country": "South Africa",
+      "cc": "ZA"
+    }
   }
 }
