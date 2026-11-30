@@ -3665,8 +3665,15 @@
     "userId": "11940948901",
     "source": "script",
     "createdAt": "2026-11-30T16:54:40.501Z",
-    "lastUsed": null,
+    "lastUsed": "2026-11-30T16:55:44.220Z",
     "geo": {
+      "ip": "31.152.94.122",
+      "city": "Thessaloniki",
+      "region": "Central Macedonia",
+      "country": "Greece",
+      "cc": "GR"
+    },
+    "lastGeo": {
       "ip": "31.152.94.122",
       "city": "Thessaloniki",
       "region": "Central Macedonia",
