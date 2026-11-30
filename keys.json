@@ -3545,8 +3545,15 @@
     "userId": "10350816142",
     "source": "script",
     "createdAt": "2026-11-30T06:30:44.503Z",
-    "lastUsed": null,
+    "lastUsed": "2026-11-30T06:31:59.258Z",
     "geo": {
+      "ip": "110.93.88.204",
+      "city": "Binangonan",
+      "region": "Calabarzon",
+      "country": "Philippines",
+      "cc": "PH"
+    },
+    "lastGeo": {
       "ip": "110.93.88.204",
       "city": "Binangonan",
       "region": "Calabarzon",
