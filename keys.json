@@ -3800,5 +3800,22 @@
       "country": "Vietnam",
       "cc": "VN"
     }
+  },
+  "VH-4E7473-CE114F-D1A62C": {
+    "expires": "2026-12-02T07:01:01.540Z",
+    "hwid": "10452265254-db4b84af-f455-4f8f-98e3-73a798b31321",
+    "browserHwid": null,
+    "username": "its_keishajelek",
+    "userId": "10452265254",
+    "source": "script",
+    "createdAt": "2026-12-01T07:01:02.144Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "180.249.154.66",
+      "city": "Central Jakarta",
+      "region": "Jakarta",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
