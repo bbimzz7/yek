@@ -3889,5 +3889,22 @@
       "country": "Kazakhstan",
       "cc": "KZ"
     }
+  },
+  "VH-4761A9-CF88F1-881F34": {
+    "expires": "2026-12-02T12:59:11.255Z",
+    "hwid": "8656047608-3bfc34d1-c2bd-4d2a-b94d-8fe696e5af66",
+    "browserHwid": null,
+    "username": "ni_ka101111",
+    "userId": "8656047608",
+    "source": "script",
+    "createdAt": "2026-12-01T12:59:11.828Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "27.109.114.141",
+      "city": "Phnom Penh",
+      "region": "Phnom Penh",
+      "country": "Cambodia",
+      "cc": "KH"
+    }
   }
 }
