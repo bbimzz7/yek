@@ -3874,8 +3874,15 @@
     "userId": "4084714980",
     "source": "script",
     "createdAt": "2026-12-01T11:10:05.329Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-01T11:10:13.630Z",
     "geo": {
+      "ip": "188.247.203.112",
+      "city": "Petropavl",
+      "region": "North Kazakhstan",
+      "country": "Kazakhstan",
+      "cc": "KZ"
+    },
+    "lastGeo": {
       "ip": "188.247.203.112",
       "city": "Petropavl",
       "region": "North Kazakhstan",
