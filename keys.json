@@ -3985,5 +3985,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-2F634A-B3F666-5FF1AB": {
+    "expires": "2026-12-02T22:07:20.099Z",
+    "hwid": "8746556471-916c44d9-5ad3-4bc6-90f1-e494ed979099",
+    "browserHwid": null,
+    "username": "demiurge033",
+    "userId": "8746556471",
+    "source": "script",
+    "createdAt": "2026-12-01T22:07:20.660Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "112.215.240.194",
+      "city": "Surabaya",
+      "region": "East Java",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
