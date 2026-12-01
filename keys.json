@@ -3728,5 +3728,22 @@
       "country": "Singapore",
       "cc": "SG"
     }
+  },
+  "VH-21F94A-315F2B-CACE1A": {
+    "expires": "2026-12-02T01:07:17.024Z",
+    "hwid": "2651482621-f1523bf6-6f0d-4c22-8221-dd09ca1ce1b7",
+    "browserHwid": null,
+    "username": "Saullopez20",
+    "userId": "2651482621",
+    "source": "script",
+    "createdAt": "2026-12-01T01:07:17.544Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "201.171.9.165",
+      "city": "Tijuana",
+      "region": "Baja California",
+      "country": "Mexico",
+      "cc": "MX"
+    }
   }
 }
