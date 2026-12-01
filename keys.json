@@ -3937,5 +3937,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-89B678-80B5AE-2D4B15": {
+    "expires": "2026-12-02T17:44:51.772Z",
+    "hwid": "11965105829-72bc3ed5-131d-4dfb-b220-a79853c828ed",
+    "browserHwid": null,
+    "username": "Liliy_sla123",
+    "userId": "11965105829",
+    "source": "script",
+    "createdAt": "2026-12-01T17:44:52.321Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "197.148.35.197",
+      "city": "Luanda",
+      "region": "Luanda Province",
+      "country": "Angola",
+      "cc": "AO"
+    }
   }
 }
