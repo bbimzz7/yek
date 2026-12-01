@@ -3913,5 +3913,22 @@
       "country": "Cambodia",
       "cc": "KH"
     }
+  },
+  "VH-816351-362AEB-1EBA5C": {
+    "expires": "2026-12-02T15:32:16.992Z",
+    "hwid": "12058420171-e4cf8e3a-e2d2-479a-99d5-3cbe1ac0bbfc",
+    "browserHwid": null,
+    "username": "mbudkritingg",
+    "userId": "12058420171",
+    "source": "script",
+    "createdAt": "2026-12-01T15:32:17.945Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "103.79.246.81",
+      "city": "Malang",
+      "region": "East Java",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
