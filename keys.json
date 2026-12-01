@@ -3961,5 +3961,22 @@
       "country": "Angola",
       "cc": "AO"
     }
+  },
+  "VH-2AF5C9-B69F53-919761": {
+    "expires": "2026-12-02T21:06:36.828Z",
+    "hwid": "11124269649-cd5ceab2-b2b5-4cb9-b9bc-a167f18b8036",
+    "browserHwid": null,
+    "username": "naeca70",
+    "userId": "11124269649",
+    "source": "script",
+    "createdAt": "2026-12-01T21:06:37.325Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "103.131.19.33",
+      "city": "Bilo",
+      "region": "East Java",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
