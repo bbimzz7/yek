@@ -3994,8 +3994,15 @@
     "userId": "8746556471",
     "source": "script",
     "createdAt": "2026-12-01T22:07:20.660Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-01T22:07:28.102Z",
     "geo": {
+      "ip": "112.215.240.194",
+      "city": "Surabaya",
+      "region": "East Java",
+      "country": "Indonesia",
+      "cc": "ID"
+    },
+    "lastGeo": {
       "ip": "112.215.240.194",
       "city": "Surabaya",
       "region": "East Java",
