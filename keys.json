@@ -3848,5 +3848,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-AD38F0-676ABA-9B1756": {
+    "expires": "2026-12-02T10:25:03.906Z",
+    "hwid": "9248067196-e18d043c-fbfc-4486-af42-c2f23c80f526",
+    "browserHwid": null,
+    "username": "stiwart161",
+    "userId": "9248067196",
+    "source": "script",
+    "createdAt": "2026-12-01T10:25:04.530Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "49.145.232.136",
+      "city": "Santo Tomas",
+      "region": "Davao Region",
+      "country": "Philippines",
+      "cc": "PH"
+    }
   }
 }
