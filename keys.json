@@ -3922,8 +3922,15 @@
     "userId": "12058420171",
     "source": "script",
     "createdAt": "2026-12-01T15:32:17.945Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-01T15:32:29.015Z",
     "geo": {
+      "ip": "103.79.246.81",
+      "city": "Malang",
+      "region": "East Java",
+      "country": "Indonesia",
+      "cc": "ID"
+    },
+    "lastGeo": {
       "ip": "103.79.246.81",
       "city": "Malang",
       "region": "East Java",
