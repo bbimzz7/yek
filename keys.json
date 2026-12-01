@@ -3946,8 +3946,15 @@
     "userId": "11965105829",
     "source": "script",
     "createdAt": "2026-12-01T17:44:52.321Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-01T17:45:04.760Z",
     "geo": {
+      "ip": "197.148.35.197",
+      "city": "Luanda",
+      "region": "Luanda Province",
+      "country": "Angola",
+      "cc": "AO"
+    },
+    "lastGeo": {
       "ip": "197.148.35.197",
       "city": "Luanda",
       "region": "Luanda Province",
