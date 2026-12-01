@@ -3824,5 +3824,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-588A6B-5155EE-5D6C29": {
+    "expires": "2026-12-02T07:10:57.170Z",
+    "hwid": "10364737036-f9f3a00f-94d0-42b5-a238-9086d16d7c63",
+    "browserHwid": null,
+    "username": "KING_0210140",
+    "userId": "10364737036",
+    "source": "script",
+    "createdAt": "2026-12-01T07:10:57.788Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "45.198.8.2",
+      "city": "Enrekang",
+      "region": "South Sulawesi",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
