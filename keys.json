@@ -3776,5 +3776,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-A21DF2-92D05E-F0DFF9": {
+    "expires": "2026-12-02T06:25:56.806Z",
+    "hwid": "11858614838-4B3D9A9B-6B3D-475C-BB12-9286591C4DEE",
+    "browserHwid": null,
+    "username": "Toongnem_7",
+    "userId": "11858614838",
+    "source": "script",
+    "createdAt": "2026-12-01T06:25:57.499Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "14.191.29.93",
+      "city": "Hanoi",
+      "region": "Hanoi",
+      "country": "Vietnam",
+      "cc": "VN"
+    }
   }
 }
