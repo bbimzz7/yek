@@ -3752,5 +3752,22 @@
       "country": "Mexico",
       "cc": "MX"
     }
+  },
+  "VH-D5ED3A-28B4D5-30386E": {
+    "expires": "2026-12-02T04:24:41.589Z",
+    "hwid": "11574295433-4add7366-4796-4a1b-b1b8-750fa639a67f",
+    "browserHwid": null,
+    "username": "nayaaa_ayy",
+    "userId": "11574295433",
+    "source": "script",
+    "createdAt": "2026-12-01T04:24:42.009Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "140.213.145.157",
+      "city": "Padang",
+      "region": "West Sumatra",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
