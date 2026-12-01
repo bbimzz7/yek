@@ -3865,5 +3865,22 @@
       "country": "Philippines",
       "cc": "PH"
     }
+  },
+  "VH-B3ADD2-ED9262-7BD121": {
+    "expires": "2026-12-02T11:10:04.710Z",
+    "hwid": "4084714980-bba10d8f-cfa3-41e9-8294-4d74b75e959d",
+    "browserHwid": null,
+    "username": "CHUBZIK_0828",
+    "userId": "4084714980",
+    "source": "script",
+    "createdAt": "2026-12-01T11:10:05.329Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "188.247.203.112",
+      "city": "Petropavl",
+      "region": "North Kazakhstan",
+      "country": "Kazakhstan",
+      "cc": "KZ"
+    }
   }
 }
