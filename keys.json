@@ -3761,8 +3761,15 @@
     "userId": "11574295433",
     "source": "script",
     "createdAt": "2026-12-01T04:24:42.009Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-01T04:26:43.128Z",
     "geo": {
+      "ip": "140.213.145.157",
+      "city": "Padang",
+      "region": "West Sumatra",
+      "country": "Indonesia",
+      "cc": "ID"
+    },
+    "lastGeo": {
       "ip": "140.213.145.157",
       "city": "Padang",
       "region": "West Sumatra",
