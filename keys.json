@@ -4009,5 +4009,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-787A46-F4A2C7-F25B75": {
+    "expires": "2026-12-03T00:07:07.941Z",
+    "hwid": "11573186334-60226715-fcdc-40be-a27c-cb61f9bf391f",
+    "browserHwid": null,
+    "username": "R4D_543",
+    "userId": "11573186334",
+    "source": "script",
+    "createdAt": "2026-12-02T00:07:08.473Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "197.87.131.134",
+      "city": "Sasolburg",
+      "region": "Free State",
+      "country": "South Africa",
+      "cc": "ZA"
+    }
   }
 }
