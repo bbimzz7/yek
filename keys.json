@@ -4066,8 +4066,15 @@
     "userId": "11124269649",
     "source": "script",
     "createdAt": "2026-12-02T06:28:05.051Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-02T06:28:46.371Z",
     "geo": {
+      "ip": "103.131.19.33",
+      "city": "Bilo",
+      "region": "East Java",
+      "country": "Indonesia",
+      "cc": "ID"
+    },
+    "lastGeo": {
       "ip": "103.131.19.33",
       "city": "Bilo",
       "region": "East Java",
