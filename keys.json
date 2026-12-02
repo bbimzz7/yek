@@ -4081,5 +4081,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-394C47-E562C8-0EA498": {
+    "expires": "2026-12-03T12:17:35.585Z",
+    "hwid": "12037898351-26c06013-80d1-44ee-8888-dbd19d89597f",
+    "browserHwid": null,
+    "username": "okesajai",
+    "userId": "12037898351",
+    "source": "script",
+    "createdAt": "2026-12-02T12:17:36.134Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "103.86.117.17",
+      "city": "Lenteng",
+      "region": "East Java",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
