@@ -4090,8 +4090,15 @@
     "userId": "12037898351",
     "source": "script",
     "createdAt": "2026-12-02T12:17:36.134Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-02T12:18:41.761Z",
     "geo": {
+      "ip": "103.86.117.17",
+      "city": "Lenteng",
+      "region": "East Java",
+      "country": "Indonesia",
+      "cc": "ID"
+    },
+    "lastGeo": {
       "ip": "103.86.117.17",
       "city": "Lenteng",
       "region": "East Java",
