@@ -4033,5 +4033,22 @@
       "country": "South Africa",
       "cc": "ZA"
     }
+  },
+  "VH-1891F5-5602AF-95AFFA": {
+    "expires": "2026-12-03T01:11:13.698Z",
+    "hwid": "8385895059-1b21fbe2-afdd-435c-86e7-bc2e864eb800",
+    "browserHwid": null,
+    "username": "FADZZFOREER3",
+    "userId": "8385895059",
+    "source": "script",
+    "createdAt": "2026-12-02T01:11:14.167Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "160.236.31.253",
+      "city": "Tangerang",
+      "region": "Banten",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
