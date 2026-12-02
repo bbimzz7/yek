@@ -4057,5 +4057,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-0901EC-10251F-99D2BD": {
+    "expires": "2026-12-03T06:28:04.551Z",
+    "hwid": "11124269649-e0906949-96da-4059-acd2-488b36ea6325",
+    "browserHwid": null,
+    "username": "naeca70",
+    "userId": "11124269649",
+    "source": "script",
+    "createdAt": "2026-12-02T06:28:05.051Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "103.131.19.33",
+      "city": "Bilo",
+      "region": "East Java",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
