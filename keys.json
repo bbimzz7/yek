@@ -4162,8 +4162,15 @@
     "userId": "11983447827",
     "source": "script",
     "createdAt": "2026-12-03T17:10:45.007Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-03T17:11:24.713Z",
     "geo": {
+      "ip": "169.224.32.134",
+      "city": "Basra",
+      "region": "Basra Governorate",
+      "country": "Iraq",
+      "cc": "IQ"
+    },
+    "lastGeo": {
       "ip": "169.224.32.134",
       "city": "Basra",
       "region": "Basra Governorate",
