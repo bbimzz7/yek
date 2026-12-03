@@ -4129,5 +4129,22 @@
       "country": "Brazil",
       "cc": "BR"
     }
+  },
+  "VH-555B0A-A2019F-DE562B": {
+    "expires": "2026-12-04T15:58:51.172Z",
+    "hwid": "9439740680-2dfa0412-50bf-4462-ade1-96361f1b1908",
+    "browserHwid": null,
+    "username": "DikriAF1",
+    "userId": "9439740680",
+    "source": "script",
+    "createdAt": "2026-12-03T15:58:51.711Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "112.215.45.56",
+      "city": "East Jakarta",
+      "region": "Jakarta",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
