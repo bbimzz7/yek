@@ -4186,8 +4186,15 @@
     "userId": "12091807877",
     "source": "script",
     "createdAt": "2026-12-03T19:45:13.262Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-03T19:45:24.999Z",
     "geo": {
+      "ip": "140.213.6.108",
+      "city": "East Jakarta",
+      "region": "Jakarta",
+      "country": "Indonesia",
+      "cc": "ID"
+    },
+    "lastGeo": {
       "ip": "140.213.6.108",
       "city": "East Jakarta",
       "region": "Jakarta",
