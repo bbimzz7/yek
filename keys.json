@@ -4153,5 +4153,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-74CA40-B43C14-AFB209": {
+    "expires": "2026-12-04T17:10:44.509Z",
+    "hwid": "11983447827-a7abda88-afd3-4185-b4b1-4c4c29602639",
+    "browserHwid": null,
+    "username": "5535854",
+    "userId": "11983447827",
+    "source": "script",
+    "createdAt": "2026-12-03T17:10:45.007Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "169.224.32.134",
+      "city": "Basra",
+      "region": "Basra Governorate",
+      "country": "Iraq",
+      "cc": "IQ"
+    }
   }
 }
