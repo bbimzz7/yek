@@ -4177,5 +4177,22 @@
       "country": "Iraq",
       "cc": "IQ"
     }
+  },
+  "VH-39555B-1EA669-FDDCF6": {
+    "expires": "2026-12-04T19:45:12.682Z",
+    "hwid": "12091807877-2dfa0412-50bf-4462-ade1-96361f1b1908",
+    "browserHwid": null,
+    "username": "Fadlan_ahm",
+    "userId": "12091807877",
+    "source": "script",
+    "createdAt": "2026-12-03T19:45:13.262Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "140.213.6.108",
+      "city": "East Jakarta",
+      "region": "Jakarta",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
