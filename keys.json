@@ -4210,8 +4210,15 @@
     "userId": "8507166041",
     "source": "script",
     "createdAt": "2026-12-03T21:20:42.365Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-03T21:21:38.162Z",
     "geo": {
+      "ip": "157.85.208.124",
+      "city": "Bekasi",
+      "region": "West Java",
+      "country": "Indonesia",
+      "cc": "ID"
+    },
+    "lastGeo": {
       "ip": "157.85.208.124",
       "city": "Bekasi",
       "region": "West Java",
