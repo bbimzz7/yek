@@ -4114,8 +4114,15 @@
     "userId": "5831517043",
     "source": "script",
     "createdAt": "2026-12-03T09:54:12.060Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-03T09:54:44.388Z",
     "geo": {
+      "ip": "187.5.200.115",
+      "city": "Caxias do Sul",
+      "region": "Rio Grande do Sul",
+      "country": "Brazil",
+      "cc": "BR"
+    },
+    "lastGeo": {
       "ip": "187.5.200.115",
       "city": "Caxias do Sul",
       "region": "Rio Grande do Sul",
