@@ -4105,5 +4105,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-D7D30D-B412DB-74C8AE": {
+    "expires": "2026-12-04T09:54:11.522Z",
+    "hwid": "5831517043-faff9209-84ed-4354-8e01-0a906da0e390",
+    "browserHwid": null,
+    "username": "ROB_TVB",
+    "userId": "5831517043",
+    "source": "script",
+    "createdAt": "2026-12-03T09:54:12.060Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "187.5.200.115",
+      "city": "Caxias do Sul",
+      "region": "Rio Grande do Sul",
+      "country": "Brazil",
+      "cc": "BR"
+    }
   }
 }
