@@ -4225,5 +4225,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-B78119-136385-D65A48": {
+    "expires": "2026-12-05T05:40:55.733Z",
+    "hwid": "3755511661-ac8078fb-02e8-4548-a5d3-1edb5e4f03b1",
+    "browserHwid": null,
+    "username": "klarka2021CZ",
+    "userId": "3755511661",
+    "source": "script",
+    "createdAt": "2026-12-04T05:40:56.211Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "112.215.200.172",
+      "city": "Bintuhan",
+      "region": "Bengkulu",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
