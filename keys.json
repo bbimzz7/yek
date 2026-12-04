@@ -4234,8 +4234,15 @@
     "userId": "3755511661",
     "source": "script",
     "createdAt": "2026-12-04T05:40:56.211Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-04T05:44:25.396Z",
     "geo": {
+      "ip": "112.215.200.172",
+      "city": "Bintuhan",
+      "region": "Bengkulu",
+      "country": "Indonesia",
+      "cc": "ID"
+    },
+    "lastGeo": {
       "ip": "112.215.200.172",
       "city": "Bintuhan",
       "region": "Bengkulu",
