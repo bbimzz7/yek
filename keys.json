@@ -4258,8 +4258,15 @@
     "userId": "4019203973",
     "source": "script",
     "createdAt": "2026-12-04T08:42:53.649Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-04T08:44:15.717Z",
     "geo": {
+      "ip": "152.59.81.21",
+      "city": "Ludhiana",
+      "region": "Punjab",
+      "country": "India",
+      "cc": "IN"
+    },
+    "lastGeo": {
       "ip": "152.59.81.21",
       "city": "Ludhiana",
       "region": "Punjab",
