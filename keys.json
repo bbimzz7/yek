@@ -4249,5 +4249,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-B146CB-F83619-DE1F58": {
+    "expires": "2026-12-05T08:42:53.114Z",
+    "hwid": "4019203973-8ec90fe0-e3ec-4b1d-b8cb-adee3f0bb4e8",
+    "browserHwid": null,
+    "username": "judgesaab001",
+    "userId": "4019203973",
+    "source": "script",
+    "createdAt": "2026-12-04T08:42:53.649Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "152.59.81.21",
+      "city": "Ludhiana",
+      "region": "Punjab",
+      "country": "India",
+      "cc": "IN"
+    }
   }
 }
