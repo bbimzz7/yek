@@ -4297,5 +4297,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-68338F-93AFB6-FA3216": {
+    "expires": "2026-12-05T16:11:35.118Z",
+    "hwid": "9439740680-2dfa0412-50bf-4462-ade1-96361f1b1908",
+    "browserHwid": null,
+    "username": "DikriAF1",
+    "userId": "9439740680",
+    "source": "script",
+    "createdAt": "2026-12-04T16:11:35.692Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "140.213.14.79",
+      "city": "West Jakarta",
+      "region": "Jakarta",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
