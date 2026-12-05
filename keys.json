@@ -4474,8 +4474,15 @@
     "userId": "10820044442",
     "source": "script",
     "createdAt": "2026-12-05T21:29:38.236Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-05T21:32:30.975Z",
     "geo": {
+      "ip": "154.50.125.152",
+      "city": "Baní",
+      "region": "Peravia",
+      "country": "Dominican Republic",
+      "cc": "DO"
+    },
+    "lastGeo": {
       "ip": "154.50.125.152",
       "city": "Baní",
       "region": "Peravia",
