@@ -4378,8 +4378,15 @@
     "userId": "8344882324",
     "source": "script",
     "createdAt": "2026-12-05T16:13:17.928Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-05T16:13:25.954Z",
     "geo": {
+      "ip": "167.0.241.34",
+      "city": "Barranquilla",
+      "region": "Atlántico",
+      "country": "Colombia",
+      "cc": "CO"
+    },
+    "lastGeo": {
       "ip": "167.0.241.34",
       "city": "Barranquilla",
       "region": "Atlántico",
