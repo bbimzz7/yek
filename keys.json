@@ -4393,5 +4393,22 @@
       "country": "Colombia",
       "cc": "CO"
     }
+  },
+  "VH-5EE44A-0F6497-B7CEA3": {
+    "expires": "2026-12-06T17:12:42.647Z",
+    "hwid": "12011027188-d01fcc8f-73b1-4b6d-9bf6-52a55bce7f5f",
+    "browserHwid": null,
+    "username": "FC4TY3",
+    "userId": "12011027188",
+    "source": "script",
+    "createdAt": "2026-12-05T17:12:43.116Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "152.0.229.111",
+      "city": "Santiago de los Caballeros",
+      "region": "Santiago Province",
+      "country": "Dominican Republic",
+      "cc": "DO"
+    }
   }
 }
