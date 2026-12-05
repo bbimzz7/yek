@@ -4441,5 +4441,22 @@
       "country": "Brazil",
       "cc": "BR"
     }
+  },
+  "VH-5CD4C2-A30C9A-A78D29": {
+    "expires": "2026-12-06T20:39:53.757Z",
+    "hwid": "11924542670-0dc2a86b-892a-4f74-a967-6cdc1a5abcb8",
+    "browserHwid": null,
+    "username": "syaa_6656",
+    "userId": "11924542670",
+    "source": "script",
+    "createdAt": "2026-12-05T20:39:54.238Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "101.255.165.157",
+      "city": "Depok",
+      "region": "West Java",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
