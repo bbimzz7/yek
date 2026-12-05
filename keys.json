@@ -4402,8 +4402,15 @@
     "userId": "12011027188",
     "source": "script",
     "createdAt": "2026-12-05T17:12:43.116Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-05T17:14:08.345Z",
     "geo": {
+      "ip": "152.0.229.111",
+      "city": "Santiago de los Caballeros",
+      "region": "Santiago Province",
+      "country": "Dominican Republic",
+      "cc": "DO"
+    },
+    "lastGeo": {
       "ip": "152.0.229.111",
       "city": "Santiago de los Caballeros",
       "region": "Santiago Province",
