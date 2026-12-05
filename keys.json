@@ -4321,5 +4321,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-784F0B-B56148-8A3D25": {
+    "expires": "2026-12-06T08:15:00.982Z",
+    "hwid": "12041572946-69febd5a-2281-4df3-a2be-360610862155",
+    "browserHwid": null,
+    "username": "hacker_Bacon67694",
+    "userId": "12041572946",
+    "source": "script",
+    "createdAt": "2026-12-05T08:15:01.463Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "112.202.104.105",
+      "city": "Carmona",
+      "region": "Calabarzon",
+      "country": "Philippines",
+      "cc": "PH"
+    }
   }
 }
