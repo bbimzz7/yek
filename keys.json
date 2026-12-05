@@ -4417,5 +4417,22 @@
       "country": "Dominican Republic",
       "cc": "DO"
     }
+  },
+  "VH-9B8235-89B681-F3369E": {
+    "expires": "2026-12-06T19:26:54.855Z",
+    "hwid": "12117189413-a52ee395-aa89-40bd-9c39-16036bd4cbaf",
+    "browserHwid": null,
+    "username": "flowers110101111",
+    "userId": "12117189413",
+    "source": "script",
+    "createdAt": "2026-12-05T19:26:55.413Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "186.235.191.13",
+      "city": "Caruaru",
+      "region": "Pernambuco",
+      "country": "Brazil",
+      "cc": "BR"
+    }
   }
 }
