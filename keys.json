@@ -4450,8 +4450,15 @@
     "userId": "11924542670",
     "source": "script",
     "createdAt": "2026-12-05T20:39:54.238Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-05T20:48:16.900Z",
     "geo": {
+      "ip": "101.255.165.157",
+      "city": "Depok",
+      "region": "West Java",
+      "country": "Indonesia",
+      "cc": "ID"
+    },
+    "lastGeo": {
       "ip": "101.255.165.157",
       "city": "Depok",
       "region": "West Java",
