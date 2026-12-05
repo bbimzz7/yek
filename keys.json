@@ -4354,8 +4354,15 @@
     "userId": "10784280197",
     "source": "script",
     "createdAt": "2026-12-05T13:52:13.274Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-05T13:53:15.119Z",
     "geo": {
+      "ip": "223.25.56.65",
+      "city": "Olongapo City",
+      "region": "Central Luzon",
+      "country": "Philippines",
+      "cc": "PH"
+    },
+    "lastGeo": {
       "ip": "223.25.56.65",
       "city": "Olongapo City",
       "region": "Central Luzon",
