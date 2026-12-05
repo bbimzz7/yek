@@ -4345,5 +4345,22 @@
       "country": "Philippines",
       "cc": "PH"
     }
+  },
+  "VH-F42CC7-AF5F60-2E7479": {
+    "expires": "2026-12-06T13:52:12.742Z",
+    "hwid": "10784280197-e4f0ce8e-b6b6-442b-98f4-354fccdb9aeb",
+    "browserHwid": null,
+    "username": "rizzleab89",
+    "userId": "10784280197",
+    "source": "script",
+    "createdAt": "2026-12-05T13:52:13.274Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "223.25.56.65",
+      "city": "Olongapo City",
+      "region": "Central Luzon",
+      "country": "Philippines",
+      "cc": "PH"
+    }
   }
 }
