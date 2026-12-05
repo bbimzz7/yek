@@ -4426,8 +4426,15 @@
     "userId": "12117189413",
     "source": "script",
     "createdAt": "2026-12-05T19:26:55.413Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-05T19:27:08.353Z",
     "geo": {
+      "ip": "186.235.191.13",
+      "city": "Caruaru",
+      "region": "Pernambuco",
+      "country": "Brazil",
+      "cc": "BR"
+    },
+    "lastGeo": {
       "ip": "186.235.191.13",
       "city": "Caruaru",
       "region": "Pernambuco",
