@@ -4465,5 +4465,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-E637DD-FAE0A2-EA4E48": {
+    "expires": "2026-12-06T21:29:37.738Z",
+    "hwid": "10820044442-3ef308d7-0f43-438e-b9fa-4b683c760a51",
+    "browserHwid": null,
+    "username": "djfhfjj_0",
+    "userId": "10820044442",
+    "source": "script",
+    "createdAt": "2026-12-05T21:29:38.236Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "154.50.125.152",
+      "city": "Baní",
+      "region": "Peravia",
+      "country": "Dominican Republic",
+      "cc": "DO"
+    }
   }
 }
