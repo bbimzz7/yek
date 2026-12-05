@@ -4330,8 +4330,15 @@
     "userId": "12041572946",
     "source": "script",
     "createdAt": "2026-12-05T08:15:01.463Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-05T08:16:09.862Z",
     "geo": {
+      "ip": "112.202.104.105",
+      "city": "Carmona",
+      "region": "Calabarzon",
+      "country": "Philippines",
+      "cc": "PH"
+    },
+    "lastGeo": {
       "ip": "112.202.104.105",
       "city": "Carmona",
       "region": "Calabarzon",
