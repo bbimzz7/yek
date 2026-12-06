@@ -4506,5 +4506,22 @@
       "country": "Colombia",
       "cc": "CO"
     }
+  },
+  "VH-393DF0-A748EE-62E3FA": {
+    "expires": "2026-12-07T11:15:16.570Z",
+    "hwid": "1551225719-5b9f5871-7b75-414f-bd9a-5efd4ad15aa9",
+    "browserHwid": null,
+    "username": "Nightmare_Lera0",
+    "userId": "1551225719",
+    "source": "script",
+    "createdAt": "2026-12-06T11:15:17.114Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "114.10.144.120",
+      "city": "Bandung",
+      "region": "West Java",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
