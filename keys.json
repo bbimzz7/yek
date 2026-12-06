@@ -4489,5 +4489,22 @@
       "country": "Dominican Republic",
       "cc": "DO"
     }
+  },
+  "VH-FED53A-AA43BD-87E5C5": {
+    "expires": "2026-12-07T00:16:12.083Z",
+    "hwid": "4593711108-4db263f2-8b05-454f-85b1-849605fee9b2",
+    "browserHwid": null,
+    "username": "maximil2254i",
+    "userId": "4593711108",
+    "source": "script",
+    "createdAt": "2026-12-06T00:16:12.618Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "186.119.179.249",
+      "city": "Barranquilla",
+      "region": "Atlántico",
+      "country": "Colombia",
+      "cc": "CO"
+    }
   }
 }
