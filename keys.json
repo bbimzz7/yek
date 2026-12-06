@@ -4515,9 +4515,16 @@
     "userId": "1551225719",
     "source": "script",
     "createdAt": "2026-12-06T11:15:17.114Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-06T11:15:25.675Z",
     "geo": {
       "ip": "114.10.144.120",
+      "city": "Bandung",
+      "region": "West Java",
+      "country": "Indonesia",
+      "cc": "ID"
+    },
+    "lastGeo": {
+      "ip": "114.10.149.120",
       "city": "Bandung",
       "region": "West Java",
       "country": "Indonesia",
