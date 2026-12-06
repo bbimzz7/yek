@@ -4530,5 +4530,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-5660F4-C1FE35-D2E92F": {
+    "expires": "2026-12-07T12:23:06.328Z",
+    "hwid": "12032245523-f90bd153-1e07-4e79-8320-fe9106bf88cd",
+    "browserHwid": null,
+    "username": "adu020212",
+    "userId": "12032245523",
+    "source": "script",
+    "createdAt": "2026-12-06T12:23:06.844Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "116.98.249.237",
+      "city": "Huế",
+      "region": "Thừa Thiên Huế Province",
+      "country": "Vietnam",
+      "cc": "VN"
+    }
   }
 }
