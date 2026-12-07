@@ -4563,8 +4563,15 @@
     "userId": "10596435710",
     "source": "script",
     "createdAt": "2026-12-07T01:36:27.044Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-07T01:36:34.733Z",
     "geo": {
+      "ip": "69.121.211.45",
+      "city": "Hempstead",
+      "region": "New York",
+      "country": "United States",
+      "cc": "US"
+    },
+    "lastGeo": {
       "ip": "69.121.211.45",
       "city": "Hempstead",
       "region": "New York",
