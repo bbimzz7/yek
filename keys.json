@@ -4746,5 +4746,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-0EFFFE-D9F938-765D02": {
+    "expires": "2026-12-08T14:13:09.655Z",
+    "hwid": "9439740680-7fd9f270-0889-41aa-894a-a351c3b896f5",
+    "browserHwid": null,
+    "username": "DikriAF1",
+    "userId": "9439740680",
+    "source": "script",
+    "createdAt": "2026-12-07T14:13:10.137Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "140.213.6.101",
+      "city": "East Jakarta",
+      "region": "Jakarta",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
