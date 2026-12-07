@@ -4818,5 +4818,22 @@
       "country": "Germany",
       "cc": "DE"
     }
+  },
+  "VH-D239E9-78B94A-7C0423": {
+    "expires": "2026-12-08T23:30:00.239Z",
+    "hwid": "8992011431-2dc2b613-7bd3-424c-bca0-4d22dbfbb0e3",
+    "browserHwid": null,
+    "username": "Santy_juegapro1",
+    "userId": "8992011431",
+    "source": "script",
+    "createdAt": "2026-12-07T23:30:00.780Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "152.202.51.18",
+      "city": "Medellín",
+      "region": "Antioquia",
+      "country": "Colombia",
+      "cc": "CO"
+    }
   }
 }
