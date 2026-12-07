@@ -4602,5 +4602,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-CACBDA-71F138-384BDE": {
+    "expires": "2026-12-08T06:01:18.040Z",
+    "hwid": "11944992579-00c47805-3e93-447f-a010-9a0f84651b37",
+    "browserHwid": null,
+    "username": "AKUNBARU7732",
+    "userId": "11944992579",
+    "source": "script",
+    "createdAt": "2026-12-07T06:01:18.663Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "182.2.104.35",
+      "city": "Pontianak",
+      "region": "West Kalimantan",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
