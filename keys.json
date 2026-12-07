@@ -4794,5 +4794,22 @@
       "country": "Morocco",
       "cc": "MA"
     }
+  },
+  "VH-D419EC-D72C66-F5D6C4": {
+    "expires": "2026-12-08T14:23:33.902Z",
+    "hwid": "10425715804-acad2b1d-63c6-4feb-af12-1df28c7eb84b",
+    "browserHwid": null,
+    "username": "black_knight1960",
+    "userId": "10425715804",
+    "source": "script",
+    "createdAt": "2026-12-07T14:23:34.443Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "207.244.209.162",
+      "city": "Frankfurt am Main",
+      "region": "Hesse",
+      "country": "Germany",
+      "cc": "DE"
+    }
   }
 }
