@@ -4698,5 +4698,22 @@
       "country": "Pakistan",
       "cc": "PK"
     }
+  },
+  "VH-65D551-A3854A-77B03A": {
+    "expires": "2026-12-08T11:12:01.539Z",
+    "hwid": "12091807877-7fd9f270-0889-41aa-894a-a351c3b896f5",
+    "browserHwid": null,
+    "username": "Fadlan_ahm",
+    "userId": "12091807877",
+    "source": "script",
+    "createdAt": "2026-12-07T11:12:02.142Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "140.213.14.151",
+      "city": "West Jakarta",
+      "region": "Jakarta",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
