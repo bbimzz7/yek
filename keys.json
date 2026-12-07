@@ -4650,5 +4650,22 @@
       "country": "Croatia",
       "cc": "HR"
     }
+  },
+  "VH-040CF2-7C2FA1-089635": {
+    "expires": "2026-12-08T10:21:15.638Z",
+    "hwid": "10639288636-63b87c86-8af2-4816-bdc2-935a870a3742",
+    "browserHwid": null,
+    "username": "uraaa_rawr6",
+    "userId": "10639288636",
+    "source": "script",
+    "createdAt": "2026-12-07T10:21:16.183Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "103.175.241.9",
+      "city": "Purwokerto",
+      "region": "Central Java",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
