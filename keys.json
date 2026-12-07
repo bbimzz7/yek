@@ -4683,8 +4683,15 @@
     "userId": "11977832740",
     "source": "script",
     "createdAt": "2026-12-07T10:30:30.081Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-07T10:30:38.824Z",
     "geo": {
+      "ip": "203.215.169.99",
+      "city": "Rawalpindi",
+      "region": "Punjab",
+      "country": "Pakistan",
+      "cc": "PK"
+    },
+    "lastGeo": {
       "ip": "203.215.169.99",
       "city": "Rawalpindi",
       "region": "Punjab",
