@@ -4674,5 +4674,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-E656CB-293136-F04DFC": {
+    "expires": "2026-12-08T10:30:29.544Z",
+    "hwid": "11977832740-BEDAD8B3-F52D-4E4D-B975-31D5FA7EC8E3",
+    "browserHwid": null,
+    "username": "ForsureHassan",
+    "userId": "11977832740",
+    "source": "script",
+    "createdAt": "2026-12-07T10:30:30.081Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "203.215.169.99",
+      "city": "Rawalpindi",
+      "region": "Punjab",
+      "country": "Pakistan",
+      "cc": "PK"
+    }
   }
 }
