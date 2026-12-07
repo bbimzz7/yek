@@ -4803,8 +4803,15 @@
     "userId": "10425715804",
     "source": "script",
     "createdAt": "2026-12-07T14:23:34.443Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-07T14:23:41.667Z",
     "geo": {
+      "ip": "207.244.209.162",
+      "city": "Frankfurt am Main",
+      "region": "Hesse",
+      "country": "Germany",
+      "cc": "DE"
+    },
+    "lastGeo": {
       "ip": "207.244.209.162",
       "city": "Frankfurt am Main",
       "region": "Hesse",
