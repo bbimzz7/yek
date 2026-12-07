@@ -4554,5 +4554,22 @@
       "country": "Vietnam",
       "cc": "VN"
     }
+  },
+  "VH-6C4C31-42516F-57E24A": {
+    "expires": "2026-12-08T01:36:26.562Z",
+    "hwid": "10596435710-12AC586C-F23C-45C0-90A6-8B4DE8D45CAC",
+    "browserHwid": null,
+    "username": "brookiismhh",
+    "userId": "10596435710",
+    "source": "script",
+    "createdAt": "2026-12-07T01:36:27.044Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "69.121.211.45",
+      "city": "Hempstead",
+      "region": "New York",
+      "country": "United States",
+      "cc": "US"
+    }
   }
 }
