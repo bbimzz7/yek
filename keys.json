@@ -4578,5 +4578,22 @@
       "country": "United States",
       "cc": "US"
     }
+  },
+  "VH-931E73-B0E458-133975": {
+    "expires": "2026-12-08T05:42:07.301Z",
+    "hwid": "12133027678-ff0f6d0a-49d0-4e12-beca-e3f83ac6c6af",
+    "browserHwid": null,
+    "username": "BaconReal123165",
+    "userId": "12133027678",
+    "source": "script",
+    "createdAt": "2026-12-07T05:42:07.788Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "140.213.118.240",
+      "city": "Surabaya",
+      "region": "East Java",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
