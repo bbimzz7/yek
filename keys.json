@@ -4722,5 +4722,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-EDA366-434C09-071F5F": {
+    "expires": "2026-12-08T12:10:07.283Z",
+    "hwid": "7491245950-414513f7-c51f-4c35-93c7-a68fbabe0708",
+    "browserHwid": null,
+    "username": "axra_xyz",
+    "userId": "7491245950",
+    "source": "script",
+    "createdAt": "2026-12-07T12:10:07.824Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "182.3.73.76",
+      "city": "Kota Jambi",
+      "region": "Jambi",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
