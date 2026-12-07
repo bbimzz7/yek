@@ -4770,5 +4770,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-A4AA15-3EF0E8-6B8510": {
+    "expires": "2026-12-08T14:15:07.487Z",
+    "hwid": "9906292041-fdc6eb3b-adb2-4905-b5e1-d133253c3cdd",
+    "browserHwid": null,
+    "username": "ktr52080",
+    "userId": "9906292041",
+    "source": "script",
+    "createdAt": "2026-12-07T14:15:08.049Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "102.98.12.5",
+      "city": "Tangier",
+      "region": "Tanger-Tetouan-Al Hoceima",
+      "country": "Morocco",
+      "cc": "MA"
+    }
   }
 }
