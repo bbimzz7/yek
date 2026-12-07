@@ -4659,8 +4659,15 @@
     "userId": "10639288636",
     "source": "script",
     "createdAt": "2026-12-07T10:21:16.183Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-07T10:24:02.364Z",
     "geo": {
+      "ip": "103.175.241.9",
+      "city": "Purwokerto",
+      "region": "Central Java",
+      "country": "Indonesia",
+      "cc": "ID"
+    },
+    "lastGeo": {
       "ip": "103.175.241.9",
       "city": "Purwokerto",
       "region": "Central Java",
