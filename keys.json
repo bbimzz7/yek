@@ -4827,8 +4827,15 @@
     "userId": "8992011431",
     "source": "script",
     "createdAt": "2026-12-07T23:30:00.780Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-07T23:30:14.546Z",
     "geo": {
+      "ip": "152.202.51.18",
+      "city": "Medellín",
+      "region": "Antioquia",
+      "country": "Colombia",
+      "cc": "CO"
+    },
+    "lastGeo": {
       "ip": "152.202.51.18",
       "city": "Medellín",
       "region": "Antioquia",
