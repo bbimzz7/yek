@@ -4635,8 +4635,15 @@
     "userId": "4035267540",
     "source": "script",
     "createdAt": "2026-12-07T09:21:45.438Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-07T09:22:37.961Z",
     "geo": {
+      "ip": "93.139.223.153",
+      "city": "Osijek",
+      "region": "County of Osijek-Baranja",
+      "country": "Croatia",
+      "cc": "HR"
+    },
+    "lastGeo": {
       "ip": "93.139.223.153",
       "city": "Osijek",
       "region": "County of Osijek-Baranja",
