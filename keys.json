@@ -4611,8 +4611,15 @@
     "userId": "11944992579",
     "source": "script",
     "createdAt": "2026-12-07T06:01:18.663Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-07T06:02:13.736Z",
     "geo": {
+      "ip": "182.2.104.35",
+      "city": "Pontianak",
+      "region": "West Kalimantan",
+      "country": "Indonesia",
+      "cc": "ID"
+    },
+    "lastGeo": {
       "ip": "182.2.104.35",
       "city": "Pontianak",
       "region": "West Kalimantan",
