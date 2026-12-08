@@ -4866,5 +4866,22 @@
       "country": "Argentina",
       "cc": "AR"
     }
+  },
+  "VH-C39C23-B72914-DF1CCC": {
+    "expires": "2026-12-09T06:58:39.391Z",
+    "hwid": "8562725127-aa2c0bc6-9b2a-4b08-acda-3904c9b394ae",
+    "browserHwid": null,
+    "username": "jover_305",
+    "userId": "8562725127",
+    "source": "script",
+    "createdAt": "2026-12-08T06:58:39.897Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "175.158.237.16",
+      "city": "Davao City",
+      "region": "Davao Region",
+      "country": "Philippines",
+      "cc": "PH"
+    }
   }
 }
