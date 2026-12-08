@@ -4890,5 +4890,22 @@
       "country": "Philippines",
       "cc": "PH"
     }
+  },
+  "VH-C2FBA6-4F880A-7582BD": {
+    "expires": "2026-12-09T09:05:41.009Z",
+    "hwid": "7249680832-C80B4AEB-9011-4E8D-A3B6-6B576C1A852E",
+    "browserHwid": null,
+    "username": "Kudakeras",
+    "userId": "7249680832",
+    "source": "script",
+    "createdAt": "2026-12-08T09:05:41.556Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "125.166.12.132",
+      "city": "Malang",
+      "region": "East Java",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
