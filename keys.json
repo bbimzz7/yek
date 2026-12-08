@@ -4947,8 +4947,15 @@
     "userId": "9906292041",
     "source": "script",
     "createdAt": "2026-12-08T12:51:44.733Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-08T12:51:58.382Z",
     "geo": {
+      "ip": "102.98.12.5",
+      "city": "Tangier",
+      "region": "Tanger-Tetouan-Al Hoceima",
+      "country": "Morocco",
+      "cc": "MA"
+    },
+    "lastGeo": {
       "ip": "102.98.12.5",
       "city": "Tangier",
       "region": "Tanger-Tetouan-Al Hoceima",
