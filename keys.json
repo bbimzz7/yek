@@ -4962,5 +4962,22 @@
       "country": "Morocco",
       "cc": "MA"
     }
+  },
+  "VH-A8AF22-4BF38B-FAADC8": {
+    "expires": "2026-12-09T14:18:18.556Z",
+    "hwid": "9439740680-7c3e95d2-fb89-4638-a32c-f823bff349f1",
+    "browserHwid": null,
+    "username": "DikriAF1",
+    "userId": "9439740680",
+    "source": "script",
+    "createdAt": "2026-12-08T14:18:19.311Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "140.213.14.252",
+      "city": "West Jakarta",
+      "region": "Jakarta",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
