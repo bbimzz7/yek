@@ -4875,8 +4875,15 @@
     "userId": "8562725127",
     "source": "script",
     "createdAt": "2026-12-08T06:58:39.897Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-08T07:00:08.425Z",
     "geo": {
+      "ip": "175.158.237.16",
+      "city": "Davao City",
+      "region": "Davao Region",
+      "country": "Philippines",
+      "cc": "PH"
+    },
+    "lastGeo": {
       "ip": "175.158.237.16",
       "city": "Davao City",
       "region": "Davao Region",
