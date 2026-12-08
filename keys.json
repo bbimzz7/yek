@@ -4923,8 +4923,15 @@
     "userId": "11585931510",
     "source": "script",
     "createdAt": "2026-12-08T11:14:08.790Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-08T11:14:17.828Z",
     "geo": {
+      "ip": "112.215.152.250",
+      "city": "West Jakarta",
+      "region": "Jakarta",
+      "country": "Indonesia",
+      "cc": "ID"
+    },
+    "lastGeo": {
       "ip": "112.215.152.250",
       "city": "West Jakarta",
       "region": "Jakarta",
