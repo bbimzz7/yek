@@ -4842,5 +4842,22 @@
       "country": "Colombia",
       "cc": "CO"
     }
+  },
+  "VH-74392A-95574B-BC1500": {
+    "expires": "2026-12-09T05:40:10.085Z",
+    "hwid": "12145247724-06d7a472-be73-4e49-9a96-877d3c952587",
+    "browserHwid": null,
+    "username": "Alexander547431",
+    "userId": "12145247724",
+    "source": "script",
+    "createdAt": "2026-12-08T05:40:10.685Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "181.209.121.238",
+      "city": "Colonia Dora",
+      "region": "Santiago del Estero",
+      "country": "Argentina",
+      "cc": "AR"
+    }
   }
 }
