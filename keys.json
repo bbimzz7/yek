@@ -5036,8 +5036,15 @@
     "userId": "7409730486",
     "source": "script",
     "createdAt": "2026-12-09T14:43:35.384Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-09T14:43:51.375Z",
     "geo": {
+      "ip": "114.12.28.98",
+      "city": "Palembang",
+      "region": "South Sumatra",
+      "country": "Indonesia",
+      "cc": "ID"
+    },
+    "lastGeo": {
       "ip": "114.12.28.98",
       "city": "Palembang",
       "region": "South Sumatra",
