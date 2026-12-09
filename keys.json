@@ -5099,5 +5099,22 @@
       "country": "Mexico",
       "cc": "MX"
     }
+  },
+  "VH-2179EA-338A36-AC3628": {
+    "expires": "2026-12-10T19:38:39.856Z",
+    "hwid": "11236671902-12fe6e4d-ec1f-427d-a6d7-82d19496adfb",
+    "browserHwid": null,
+    "username": "swunvm",
+    "userId": "11236671902",
+    "source": "script",
+    "createdAt": "2026-12-09T19:38:40.454Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "41.251.83.182",
+      "city": "Casablanca",
+      "region": "Casablanca-Settat",
+      "country": "Morocco",
+      "cc": "MA"
+    }
   }
 }
