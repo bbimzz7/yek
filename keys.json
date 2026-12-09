@@ -5123,5 +5123,22 @@
       "country": "Morocco",
       "cc": "MA"
     }
+  },
+  "VH-6BC1FF-662458-C69964": {
+    "expires": "2026-12-10T21:50:16.279Z",
+    "hwid": "1580137037-055FD490-95AE-4C35-9289-BC74161B5C1A",
+    "browserHwid": null,
+    "username": "PRO567802YI",
+    "userId": "1580137037",
+    "source": "script",
+    "createdAt": "2026-12-09T21:50:16.867Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "95.70.98.58",
+      "city": "Khabarovsk",
+      "region": "Khabarovsk",
+      "country": "Russia",
+      "cc": "RU"
+    }
   }
 }
