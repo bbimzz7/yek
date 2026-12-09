@@ -5075,5 +5075,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-B8E79E-2D89F8-8C4224": {
+    "expires": "2026-12-10T17:58:20.045Z",
+    "hwid": "12156123597-9cb508bb-d2f5-4c36-90ed-f806708d3ef1",
+    "browserHwid": null,
+    "username": "Wiliamdkdjjf",
+    "userId": "12156123597",
+    "source": "script",
+    "createdAt": "2026-12-09T17:58:20.664Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "177.124.84.26",
+      "city": "Sombrerete",
+      "region": "Zacatecas",
+      "country": "Mexico",
+      "cc": "MX"
+    }
   }
 }
