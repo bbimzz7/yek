@@ -5132,8 +5132,15 @@
     "userId": "1580137037",
     "source": "script",
     "createdAt": "2026-12-09T21:50:16.867Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-09T21:50:25.142Z",
     "geo": {
+      "ip": "95.70.98.58",
+      "city": "Khabarovsk",
+      "region": "Khabarovsk",
+      "country": "Russia",
+      "cc": "RU"
+    },
+    "lastGeo": {
       "ip": "95.70.98.58",
       "city": "Khabarovsk",
       "region": "Khabarovsk",
