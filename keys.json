@@ -4986,5 +4986,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-407A42-8E2B97-9B0A14": {
+    "expires": "2026-12-10T04:32:29.388Z",
+    "hwid": "8633126765-be66710f-ca7d-430f-82ee-d391a834d40a",
+    "browserHwid": null,
+    "username": "main_ajal4h",
+    "userId": "8633126765",
+    "source": "script",
+    "createdAt": "2026-12-09T04:32:29.918Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "114.10.30.138",
+      "city": "Ancol",
+      "region": "Jakarta",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
