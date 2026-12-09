@@ -5027,5 +5027,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-435A4D-79DCD7-31C8A0": {
+    "expires": "2026-12-10T14:43:34.797Z",
+    "hwid": "7409730486-6433d0cd-2850-49d2-8de9-19d0f587cc24",
+    "browserHwid": null,
+    "username": "Nasution2817",
+    "userId": "7409730486",
+    "source": "script",
+    "createdAt": "2026-12-09T14:43:35.384Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "114.12.28.98",
+      "city": "Palembang",
+      "region": "South Sumatra",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
