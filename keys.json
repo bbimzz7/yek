@@ -5108,8 +5108,15 @@
     "userId": "11236671902",
     "source": "script",
     "createdAt": "2026-12-09T19:38:40.454Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-09T19:39:40.505Z",
     "geo": {
+      "ip": "41.251.83.182",
+      "city": "Casablanca",
+      "region": "Casablanca-Settat",
+      "country": "Morocco",
+      "cc": "MA"
+    },
+    "lastGeo": {
       "ip": "41.251.83.182",
       "city": "Casablanca",
       "region": "Casablanca-Settat",
