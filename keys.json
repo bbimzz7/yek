@@ -5060,8 +5060,15 @@
     "userId": "10065830394",
     "source": "script",
     "createdAt": "2026-12-09T14:48:10.231Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-09T14:49:30.625Z",
     "geo": {
+      "ip": "38.183.144.19",
+      "city": "Bekasi",
+      "region": "West Java",
+      "country": "Indonesia",
+      "cc": "ID"
+    },
+    "lastGeo": {
       "ip": "38.183.144.19",
       "city": "Bekasi",
       "region": "West Java",
