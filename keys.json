@@ -5268,5 +5268,22 @@
       "country": "Ukraine",
       "cc": "UA"
     }
+  },
+  "VH-998A16-84A7F8-AA4122": {
+    "expires": "2026-12-11T17:17:46.387Z",
+    "hwid": "9439740680-7c3e95d2-fb89-4638-a32c-f823bff349f1",
+    "browserHwid": null,
+    "username": "DikriAF1",
+    "userId": "9439740680",
+    "source": "script",
+    "createdAt": "2026-12-10T17:17:46.859Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "140.213.46.156",
+      "city": "West Jakarta",
+      "region": "Jakarta",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
