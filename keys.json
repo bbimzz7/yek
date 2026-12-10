@@ -5220,5 +5220,22 @@
       "country": "Philippines",
       "cc": "PH"
     }
+  },
+  "VH-A4C80A-31EFDB-4BBD52": {
+    "expires": "2026-12-11T09:46:25.669Z",
+    "hwid": "7001530230-42c1783c-e3ce-402e-b814-043cdb99605a",
+    "browserHwid": null,
+    "username": "capooooo770",
+    "userId": "7001530230",
+    "source": "script",
+    "createdAt": "2026-12-10T09:46:26.233Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "114.10.100.185",
+      "city": "Bandar Lampung",
+      "region": "Lampung",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
