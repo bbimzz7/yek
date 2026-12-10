@@ -5292,5 +5292,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-FCE6C4-AE5A45-9259F7": {
+    "expires": "2026-12-11T20:30:28.408Z",
+    "hwid": "9933428646-ccd5516e-8acb-407d-b28d-b06039b0f8e7",
+    "browserHwid": null,
+    "username": "abill1e",
+    "userId": "9933428646",
+    "source": "script",
+    "createdAt": "2026-12-10T20:30:28.987Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "182.10.161.247",
+      "city": "Cirebon",
+      "region": "West Java",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
