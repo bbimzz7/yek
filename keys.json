@@ -5012,7 +5012,7 @@
     "userId": "9439740680",
     "source": "script",
     "createdAt": "2026-12-09T14:41:38.238Z",
-    "lastUsed": "2026-12-09T14:41:48.863Z",
+    "lastUsed": "2026-12-10T02:40:04.488Z",
     "geo": {
       "ip": "112.215.152.27",
       "city": "West Jakarta",
@@ -5021,7 +5021,7 @@
       "cc": "ID"
     },
     "lastGeo": {
-      "ip": "112.215.45.231",
+      "ip": "112.215.45.74",
       "city": "East Jakarta",
       "region": "Jakarta",
       "country": "Indonesia",
