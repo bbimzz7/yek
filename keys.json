@@ -5319,14 +5319,22 @@
   },
   "VH-9CD8C5-A4BCD5-250FBC": {
     "expires": "2026-12-11T20:46:44.176Z",
-    "hwid": null,
+    "hwid": "9325759785-fc40c56b-fabf-46b6-85ed-545953da08de",
     "browserHwid": "BR-6944546F-EQ2Q2",
     "username": "Staffutrsg",
-    "userId": null,
+    "userId": "9325759785",
     "source": "browser",
     "createdAt": "2026-12-10T20:46:44.688Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-10T20:49:56.891Z",
     "geo": {
+      "ip": "185.24.61.113",
+      "city": "Erbil",
+      "region": "Erbil Governorate",
+      "country": "Iraq",
+      "cc": "IQ"
+    },
+    "boundAt": "2026-12-10T20:49:56.857Z",
+    "lastGeo": {
       "ip": "185.24.61.113",
       "city": "Erbil",
       "region": "Erbil Governorate",
