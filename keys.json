@@ -5147,5 +5147,22 @@
       "country": "Russia",
       "cc": "RU"
     }
+  },
+  "VH-F9838D-D830C1-55FC95": {
+    "expires": "2026-12-11T00:40:07.207Z",
+    "hwid": "8951574433-ed0bdc6d-662c-4126-a356-82ea7273d76b",
+    "browserHwid": null,
+    "username": "cecep_08080",
+    "userId": "8951574433",
+    "source": "script",
+    "createdAt": "2026-12-10T00:40:07.752Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "103.133.60.10",
+      "city": "Metro",
+      "region": "Lampung",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
