@@ -5171,5 +5171,22 @@
       "country": "Indonesia",
       "cc": "ID"
     }
+  },
+  "VH-003767-90C088-23E8B4": {
+    "expires": "2026-12-11T07:59:56.324Z",
+    "hwid": "8147630947-2D1FC448-D143-4CD3-AAA3-93BB6E7A9822",
+    "browserHwid": null,
+    "username": "ahan27x",
+    "userId": "8147630947",
+    "source": "script",
+    "createdAt": "2026-12-10T07:59:56.838Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "103.133.62.26",
+      "city": "Metro",
+      "region": "Lampung",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
