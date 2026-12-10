@@ -5180,8 +5180,15 @@
     "userId": "8147630947",
     "source": "script",
     "createdAt": "2026-12-10T07:59:56.838Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-10T08:00:08.323Z",
     "geo": {
+      "ip": "103.133.62.26",
+      "city": "Metro",
+      "region": "Lampung",
+      "country": "Indonesia",
+      "cc": "ID"
+    },
+    "lastGeo": {
       "ip": "103.133.62.26",
       "city": "Metro",
       "region": "Lampung",
