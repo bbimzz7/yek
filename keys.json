@@ -5389,5 +5389,22 @@
       "country": "Philippines",
       "cc": "PH"
     }
+  },
+  "VH-95FDBD-632953-62758F": {
+    "expires": "2026-12-12T06:36:28.331Z",
+    "hwid": "12007776545-7068ef26-74fb-48de-b2be-143d88dccadc",
+    "browserHwid": null,
+    "username": "Erlin_Loverarmin",
+    "userId": "12007776545",
+    "source": "script",
+    "createdAt": "2026-12-11T06:36:28.798Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "103.159.196.22",
+      "city": "Utan",
+      "region": "Jakarta",
+      "country": "Indonesia",
+      "cc": "ID"
+    }
   }
 }
