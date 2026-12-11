@@ -5350,8 +5350,15 @@
     "userId": "7901719839",
     "source": "script",
     "createdAt": "2026-12-11T03:12:02.007Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-11T03:16:45.356Z",
     "geo": {
+      "ip": "24.99.180.147",
+      "city": "Atlanta",
+      "region": "Georgia",
+      "country": "United States",
+      "cc": "US"
+    },
+    "lastGeo": {
       "ip": "24.99.180.147",
       "city": "Atlanta",
       "region": "Georgia",
