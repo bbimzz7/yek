@@ -5398,8 +5398,15 @@
     "userId": "12007776545",
     "source": "script",
     "createdAt": "2026-12-11T06:36:28.798Z",
-    "lastUsed": null,
+    "lastUsed": "2026-12-11T06:36:44.553Z",
     "geo": {
+      "ip": "103.159.196.22",
+      "city": "Utan",
+      "region": "Jakarta",
+      "country": "Indonesia",
+      "cc": "ID"
+    },
+    "lastGeo": {
       "ip": "103.159.196.22",
       "city": "Utan",
       "region": "Jakarta",
