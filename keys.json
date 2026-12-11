@@ -5341,5 +5341,22 @@
       "country": "Iraq",
       "cc": "IQ"
     }
+  },
+  "VH-F35DBC-2A04A9-802818": {
+    "expires": "2026-12-12T03:12:01.453Z",
+    "hwid": "7901719839-b14123de-7cc5-4f2f-9b7a-61b16577b8d8",
+    "browserHwid": null,
+    "username": "itanfjfjh",
+    "userId": "7901719839",
+    "source": "script",
+    "createdAt": "2026-12-11T03:12:02.007Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "24.99.180.147",
+      "city": "Atlanta",
+      "region": "Georgia",
+      "country": "United States",
+      "cc": "US"
+    }
   }
 }
