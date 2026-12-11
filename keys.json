@@ -5365,5 +5365,22 @@
       "country": "United States",
       "cc": "US"
     }
+  },
+  "VH-0BB830-F11098-A5748A": {
+    "expires": "2026-12-12T03:27:04.869Z",
+    "hwid": "10409945110-0883a3a4-236a-4698-a300-9eea556b7169",
+    "browserHwid": null,
+    "username": "acecrimkiller0",
+    "userId": "10409945110",
+    "source": "script",
+    "createdAt": "2026-12-11T03:27:05.340Z",
+    "lastUsed": null,
+    "geo": {
+      "ip": "136.158.79.2",
+      "city": "Calamba",
+      "region": "Calabarzon",
+      "country": "Philippines",
+      "cc": "PH"
+    }
   }
 }
